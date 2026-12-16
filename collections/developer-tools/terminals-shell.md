@@ -143,7 +143,7 @@ kitty is a GPU-based terminal emulator with its own tabs, windows, and keyboard-
 
 ### Best For
 
-macOS and Linux developers who want a feature-rich terminal, including splits, without adding a separate multiplexer.
+People on macOS or Linux who want to run commands side by side in one window. For example, you can watch a server’s output in one pane while running tests in another.
 
 ### Last Verified
 
