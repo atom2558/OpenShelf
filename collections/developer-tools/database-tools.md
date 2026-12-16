@@ -27,7 +27,7 @@ DBeaver is a desktop tool for connecting to many databases, browsing schemas, an
 
 ### Best For
 
-Developers who switch between several databases and want one desktop client for everyday queries.
+Use the free Community Edition if you want to run everyday SQL queries on different databases, such as PostgreSQL and MySQL, without switching apps. Consider a paid edition separately if you need a data source or feature that Community Edition does not support.
 
 ### Last Verified
 
