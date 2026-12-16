@@ -143,7 +143,7 @@ ESLint reports problematic patterns in JavaScript and TypeScript. Rules are conf
 
 ### Best For
 
-JavaScript and TypeScript projects that want consistent checks in the editor and in CI.
+JavaScript and TypeScript developers who want to catch mistakes like using a variable they never defined. Teams can run the same checks in their editors and on every pull request.
 
 ### Last Verified
 
