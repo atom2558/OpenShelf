@@ -27,7 +27,7 @@ DBeaver is a desktop tool for connecting to many databases, browsing schemas, an
 
 ### Best For
 
-Developers who switch between several databases and want one desktop client for everyday queries.
+If you use SQLite for a local project and PostgreSQL at work, DBeaver Community Edition lets you browse tables and run SQL queries in both. You can switch databases without learning a second app.
 
 ### Last Verified
 
