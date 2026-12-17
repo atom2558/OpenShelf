@@ -16,7 +16,7 @@ Entries follow the [resource template](../../templates/resource-template.md). Na
 
 ### Description
 
-Langfuse helps teams trace and debug LLM applications. The open-source core is MIT-licensed, while enterprise modules use a separate license. You can self-host or use the cloud product.
+Langfuse records each step an AI app takes when answering a prompt, such as model calls, latency, and token usage, so you can see where a slow or wrong answer came from. Its core platform is open source under the MIT license for self-hosting, with optional enterprise modules under a separate license. Langfuse also provides a hosted cloud service if you prefer not to run it yourself.
 
 ### Key Features
 
